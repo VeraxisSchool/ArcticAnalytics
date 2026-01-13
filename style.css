@@ -1,0 +1,54 @@
+@font-face {
+  font-family: 'Blastimo'; /* Choose any name you like for your font */
+  src: url('Blastimo.ttf') format('truetype'); /* Define the path and format */
+  font-weight: normal; /* Optional: define weight/style if needed */
+  font-style: normal; /* Optional: define weight/style if needed */
+}
+
+.background {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(blue,teal);
+    position:fixed;
+}
+body {
+    margin: 0;
+}
+.logo {
+    position: absolute;
+    background-color: transparent;
+}
+.logotext {
+    position: absolute;
+    font-family: 'Blastimo', Arial, sans-serif;
+    margin-left: 120px;
+    margin-top: 25px;
+    color:white;
+    font-size: 40px;
+}
+#statusmistral {
+    font-family: sans-serif;
+    font-size: 25px;
+    color:white;
+    position:fixed;
+    margin-top: 135px;
+    margin-left: 10px;
+}
+
+#statusquillbot {
+    font-family: sans-serif;
+    font-size: 25px;
+    color:white;
+    position:fixed;
+    margin-top: 175px;
+    margin-left: 10px;
+}
+#settings {
+    font-family: sans-serif;
+    font-size: 25px;
+    color:white;
+    position:fixed;
+    margin-top: 230px;
+    margin-left: 10px;
+    cursor: pointer;
+}
